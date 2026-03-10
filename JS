@@ -5,3 +5,9 @@ for( i = 0; i < 10; i++)
 }
 
 console.log(sum);
+
+
+funtion (person, updatedPerson)
+{
+return {...person, ...updatedPerson)};
+}
